@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
@@ -60,13 +61,6 @@ function Navbar({ darkMode, setDarkMode }) {
                                 className="transition hover:text-green-500"
                             >
                                 Analyzer
-                            </Link>
-
-                            <Link
-                                to="/components"
-                                className="transition hover:text-green-500"
-                            >
-                                Components
                             </Link>
                         </>
                     )}
@@ -166,14 +160,6 @@ function Navbar({ darkMode, setDarkMode }) {
                                     className="rounded-lg px-3 py-3 transition hover:bg-green-50 hover:text-green-600 dark:hover:bg-white/10"
                                 >
                                     Analyzer
-                                </Link>
-
-                                <Link
-                                    to="/components"
-                                    onClick={closeMenu}
-                                    className="rounded-lg px-3 py-3 transition hover:bg-green-50 hover:text-green-600 dark:hover:bg-white/10"
-                                >
-                                    Components
                                 </Link>
 
                                 <div className="border-t border-gray-200 pt-3 dark:border-white/20">

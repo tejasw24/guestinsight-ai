@@ -7,7 +7,7 @@ import Dashboard from "./pages/Dashboard";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Analyzer from "./pages/Analyzer";
-import ComponentDemo from "./pages/ComponentDemo";
+
 import OAuthSuccess from "./pages/OAuthSuccess";
 
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -65,14 +65,7 @@ function App() {
           }
         />
 
-        <Route
-          path="/components"
-          element={
-            <ProtectedRoute>
-              <ComponentDemo {...themeProps} />
-            </ProtectedRoute>
-          }
-        />
+
 
         {/* Unknown routes redirect to Home */}
         <Route path="*" element={<Navigate to="/" replace />} />
